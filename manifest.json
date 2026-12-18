@@ -1,0 +1,26 @@
+{
+  "short_name": "Nostia",
+  "name": "Nostia",
+  "description": "Nostia is building AI that designs spacecraft for long-distance missions, sizing the structure, engines, power and trajectory together instead of one at a time.",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#08090a",
+  "background_color": "#08090a"
+}
